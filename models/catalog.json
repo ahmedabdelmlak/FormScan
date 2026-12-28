@@ -1,0 +1,7 @@
+{
+ "qwen35": ["Qwen3.5-2B-GGUF/Qwen3.5-2B-Q8_0.gguf", "Qwen3.5-2B-GGUF/mmproj-F16.gguf"],
+ "qwen35_4b": ["Qwen3.5-4B-GGUF/Qwen3.5-4B-Q4_K_M.gguf", "Qwen3.5-4B-GGUF/mmproj-Q8_0.gguf"],
+ "qwen35_08b": ["Qwen3.5-0.8B-GGUF/Qwen3.5-0.8B-Q8_0.gguf", "Qwen3.5-0.8B-GGUF/mmproj-F16.gguf"],
+ "lfm3vl": ["LFM3-VL-2B-GGUF/LFM3-VL-2B-Q4_K_M.gguf", "LFM3-VL-2B-GGUF/mmproj-LFM3-VL-2B-Q8_0.gguf"],
+ "lighton": ["LightOnOCR-3-0.8B-GGUF/LightOnOCR-3-0.8B.Q8_0.gguf", "LightOnOCR-3-0.8B-GGUF/LightOnOCR-3-0.8B.mmproj-q8_0.gguf"]
+}

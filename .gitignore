@@ -1,0 +1,76 @@
+# Allowlist: everything is ignored unless it is named below.
+# This folder also holds the licence signing key, issued licences, real customer
+# documents, AI models and builds. None of those may ever be committed.
+/*
+
+!/.gitignore
+!/README.md
+!/*.py
+!/public_key.pem
+!/template.json
+!/logo.png
+!/formscan.ico
+!/assets/
+!/data/
+!/tools/
+
+!/customers/
+/customers/*
+!/customers/demo-clinique/
+
+# test document generators only: their output and real documents stay out
+!/demo/
+/demo/*
+!/demo/*.py
+
+!/models/
+/models/*
+!/models/catalog.json
+
+# old copies and generated files
+*_before_*
+*_backup.py
+__pycache__/
+*.pyc
+*.log
+*.err
+
+# secrets, wherever they are
+/vendor/
+*private_key*
+issued*.json
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+*.jks
+*.keystore
+google-services.json
+*credentials*.json
+
+# private: licence-issuing tools, and tests or demos that use them or client data
+/tools/build_customer.py
+/tools/guide_shots.py
+/tools/keygen.py
+/tools/keygen_app.py
+/tools/licence_test_autre_pc.py
+/tools/make_licence_test.py
+/tools/old_tests/test_batch_ui.py
+/tools/test_100.py
+/tools/test_chain_real_code.py
+/tools/test_company_pc.py
+/tools/test_keygen_app.py
+/tools/test_keygen_reissue.py
+/tools/test_license.py
+/tools/test_license_dates.py
+/tools/test_license_packaged.py
+/tools/test_license_portable.py
+/tools/test_license_portable_real.py
+/tools/test_license_upgrade.py
+/tools/test_license_window.py
+/tools/test_trial_pages.py
+/tools/test_unlimited_app.py
+/tools/test_user_flows.py
+/tools/video_capture.py
+/tools/video_demo.py

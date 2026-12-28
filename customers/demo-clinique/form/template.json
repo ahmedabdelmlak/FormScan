@@ -1,0 +1,202 @@
+{
+ "size": [
+  1240,
+  1754
+ ],
+ "fields": {
+  "nom": {
+   "type": "text",
+   "label": "Nom",
+   "box": [
+    194,
+    160,
+    1155,
+    258
+   ]
+  },
+  "prenom": {
+   "type": "text",
+   "label": "Prénom",
+   "box": [
+    236,
+    272,
+    1155,
+    370
+   ]
+  },
+  "date_naissance": {
+   "type": "text",
+   "label": "Date de naissance",
+   "box": [
+    381,
+    384,
+    1155,
+    482
+   ]
+  },
+  "adresse": {
+   "type": "text",
+   "label": "Adresse",
+   "box": [
+    241,
+    496,
+    1155,
+    594
+   ]
+  },
+  "ville": {
+   "type": "text",
+   "label": "Ville",
+   "box": [
+    187,
+    608,
+    1155,
+    706
+   ]
+  },
+  "telephone": {
+   "type": "text",
+   "label": "Téléphone",
+   "box": [
+    274,
+    720,
+    1155,
+    818
+   ]
+  },
+  "montant": {
+   "type": "text",
+   "label": "Montant",
+   "box": [
+    239,
+    832,
+    1155,
+    930
+   ]
+  },
+  "objet": {
+   "type": "text",
+   "label": "Objet de la demande",
+   "box": [
+    411,
+    944,
+    1155,
+    1042
+   ]
+  },
+  "situation": {
+   "type": "choice",
+   "label": "Situation familiale",
+   "options": {
+    "Célibataire": [
+     420,
+     1094,
+     454,
+     1128
+    ],
+    "Marié(e)": [
+     690,
+     1094,
+     724,
+     1128
+    ],
+    "Divorcé(e)": [
+     960,
+     1094,
+     994,
+     1128
+    ]
+   }
+  },
+  "t1_designation": {
+   "type": "cell",
+   "label": "Ligne 1 · Désignation",
+   "box": [
+    96,
+    1276,
+    704,
+    1344
+   ]
+  },
+  "t1_quantite": {
+   "type": "cell",
+   "label": "Ligne 1 · Qté",
+   "box": [
+    716,
+    1276,
+    844,
+    1344
+   ]
+  },
+  "t1_prix": {
+   "type": "cell",
+   "label": "Ligne 1 · Montant",
+   "box": [
+    856,
+    1276,
+    1104,
+    1344
+   ]
+  },
+  "t2_designation": {
+   "type": "cell",
+   "label": "Ligne 2 · Désignation",
+   "box": [
+    96,
+    1354,
+    704,
+    1422
+   ]
+  },
+  "t2_quantite": {
+   "type": "cell",
+   "label": "Ligne 2 · Qté",
+   "box": [
+    716,
+    1354,
+    844,
+    1422
+   ]
+  },
+  "t2_prix": {
+   "type": "cell",
+   "label": "Ligne 2 · Montant",
+   "box": [
+    856,
+    1354,
+    1104,
+    1422
+   ]
+  },
+  "t3_designation": {
+   "type": "cell",
+   "label": "Ligne 3 · Désignation",
+   "box": [
+    96,
+    1432,
+    704,
+    1500
+   ]
+  },
+  "t3_quantite": {
+   "type": "cell",
+   "label": "Ligne 3 · Qté",
+   "box": [
+    716,
+    1432,
+    844,
+    1500
+   ]
+  },
+  "t3_prix": {
+   "type": "cell",
+   "label": "Ligne 3 · Montant",
+   "box": [
+    856,
+    1432,
+    1104,
+    1500
+   ]
+  }
+ }
+}
